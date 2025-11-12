@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de Control - Asistencias</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f7;
+      padding: 30px;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+    .contenedor {
+      max-width: 800px;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h2>📋 Registro de Asistencias</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Materia</th>
+          <th>Fecha y Hora</th>
+        </tr>
+      </thead>
+      <tbody id="tablaAsistencias">
+        <tr><td colspan="3" style="text-align:center;">Cargando registros...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script type="module" src="control.js"></script>
+</body>
+</html>
